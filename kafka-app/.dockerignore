@@ -1,0 +1,8 @@
+.git
+.gitignore
+.mvn/wrapper/maven-wrapper.jar
+target/
+*.md
+*.iml
+.idea/
+.vscode/
